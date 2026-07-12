@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">MediScope AI</string>
+    <string name="medical_disclaimer">All information is for educational purposes only and is not medical advice.</string>
+
+    <!-- Navigation / titles -->
+    <string name="title_home">MediScope AI</string>
+    <string name="title_search">Search</string>
+    <string name="title_favorites">Favorites</string>
+    <string name="title_details">Details</string>
+
+    <!-- Sections -->
+    <string name="section_popular">Popular diseases</string>
+    <string name="section_categories">Categories</string>
+    <string name="section_recently_viewed">Recently viewed</string>
+    <string name="section_overview">Overview</string>
+    <string name="section_symptoms">Symptoms</string>
+    <string name="section_causes">Causes</string>
+    <string name="section_treatments">Treatments</string>
+    <string name="section_prevention">Prevention</string>
+    <string name="section_risk_factors">Risk factors</string>
+    <string name="section_complications">Complications</string>
+    <string name="section_medications">Related medications</string>
+    <string name="section_images">Medical images</string>
+    <string name="section_videos">Educational videos</string>
+    <string name="section_ai_summary">AI summary</string>
+
+    <!-- Actions / states -->
+    <string name="action_search_hint">Search medical conditions…</string>
+    <string name="action_favorite">Add to favorites</string>
+    <string name="action_unfavorite">Remove from favorites</string>
+    <string name="action_share">Share</string>
+    <string name="action_retry">Retry</string>
+    <string name="state_loading">Loading…</string>
+    <string name="state_empty_favorites">You have no saved conditions yet.</string>
+    <string name="state_empty_search">No results found.</string>
+    <string name="state_error_generic">Something went wrong.</string>
+</resources>

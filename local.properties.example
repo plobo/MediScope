@@ -1,0 +1,11 @@
+# Copy this file to `local.properties` and fill in real values.
+# `local.properties` is git-ignored and must never be committed.
+
+# Path to your Android SDK (Android Studio sets this automatically).
+sdk.dir=/Users/YOU/Library/Android/sdk
+
+# API Ninjas Disease API — https://api-ninjas.com/api/disease
+API_NINJAS_KEY=your_api_ninjas_key_here
+
+# YouTube Data API v3 — https://console.cloud.google.com/apis/library/youtube.googleapis.com
+YOUTUBE_API_KEY=your_youtube_key_here
